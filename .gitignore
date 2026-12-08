@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+bench-results.md
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
